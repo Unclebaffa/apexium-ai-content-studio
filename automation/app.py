@@ -9,6 +9,8 @@ from dotenv import load_dotenv
 from google import genai
 
 
+import utils.transport
+import utils.session
 # =========================================================
 # PROJECT CONFIGURATION
 # =========================================================
